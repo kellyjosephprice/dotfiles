@@ -1,4 +1,4 @@
-{ config, lib, pkgs, binder-wave, ... }:
+{ config, lib, pkgs, ... }:
 
 let
   # nvim-treesitter's new (0.9+) API expects parsers to already be present
@@ -44,6 +44,7 @@ in
       fzf-vim
       goyo-vim
       rust-vim
+      gruvbox-baby
     ];
 
     initLua = ''
@@ -168,7 +169,7 @@ in
 
       require('lualine').setup {
         options = {
-          theme = dofile("${binder-wave}/plugins/nvim/lualine/binder-wave.lua")
+          theme = "gruvbox-baby"
         },
         sections = {
           lualine_a = { 'mode' },
@@ -181,7 +182,7 @@ in
       }
 
       vim.cmd.set('background=dark')
-      vim.cmd.colorscheme("binder-wave")
+      vim.cmd.colorscheme("gruvbox-baby")
 
       -- Parsers are bundled via nix (see treesitterWithGrammars above) -
       -- just turn highlighting on for these filetypes.
@@ -209,9 +210,5 @@ in
   home.file = {
     ".config/nvim/coc-settings.json".source = ../../.config/nvim/coc-settings.json;
     ".config/nvim/after/ftplugin/markdown_wrapping.vim".source = ../../.config/nvim/after/ftplugin/markdown_wrapping.vim;
-    # colorscheme (not a vim plugin package) -- "colors" is on nvim's
-    # runtimepath by default under ~/.config/nvim, so this alone makes
-    # `:colorscheme binder-wave` resolve.
-    ".config/nvim/colors/binder-wave.lua".source = "${binder-wave}/plugins/nvim/colors/binder-wave.lua";
   };
 }

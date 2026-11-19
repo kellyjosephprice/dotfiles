@@ -19,22 +19,6 @@
         "type": "github"
       }
     },
-    "binder-wave": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795110196,
-        "narHash": "sha256-Urm7F1ja6NLaN2JWJdZJV/TSadjYIvgRchNVlue/86U=",
-        "owner": "kellyjosephprice",
-        "repo": "binder-wave",
-        "rev": "e5dccb8b1952c47e4ae20494e3d1a79bf0fb1297",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kellyjosephprice",
-        "repo": "binder-wave",
-        "type": "github"
-      }
-    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -109,7 +93,6 @@
     "root": {
       "inputs": {
         "antigravity-nix": "antigravity-nix",
-        "binder-wave": "binder-wave",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs_2"
       }
