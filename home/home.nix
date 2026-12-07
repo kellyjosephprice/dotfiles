@@ -6,6 +6,7 @@
     ./modules/git.nix
     ./modules/kitty.nix
     ./modules/neovim.nix
+    ./modules/paperwm-hotkeys.nix
     ./modules/shell.nix
     ./modules/tmux.nix
     ./modules/xdg.nix
@@ -43,6 +44,7 @@
     # '')
 
     # Shared by every machine. Machine-only apps live in home/hosts/.
+    pkgs.alacritty
     pkgs.bc
     pkgs.bitwarden-cli
     pkgs.claude-code

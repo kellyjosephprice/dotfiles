@@ -42,6 +42,8 @@
   programs.nix-ld.libraries = with pkgs; [
     libGL
     openal
+    xorg.libX11
+    wayland
   ];
 
   services.xserver.xkb = {

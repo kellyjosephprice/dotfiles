@@ -18,5 +18,9 @@
       bold_italic_font = "CommitMono Bold Italic";
       hide_window_decorations = "yes";
     };
+
+    keybindings = {
+      "ctrl+alt+u" = "kitten unicode_input";
+    };
   };
 }
