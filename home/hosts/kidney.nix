@@ -6,6 +6,7 @@
 
   home.packages = [
     pkgs.htop
+    pkgs.imagemagick
     pkgs.proton-pass
   ];
 }

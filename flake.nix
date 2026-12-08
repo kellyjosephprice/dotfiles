@@ -15,6 +15,7 @@
       mkHost = { modules, home }: nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         modules = modules ++ [
+          { nixpkgs.overlays = [ antigravity-nix.overlays.default ]; }
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
@@ -26,10 +27,7 @@
     in
     {
       nixosConfigurations.ayocote = mkHost {
-        modules = [
-          ./hosts/ayocote/configuration.nix
-          { nixpkgs.overlays = [ antigravity-nix.overlays.default ]; }
-        ];
+        modules = [ ./hosts/ayocote/configuration.nix ];
         home = ./home/hosts/ayocote.nix;
       };
 

@@ -9,7 +9,6 @@
     pkgs.discord
     pkgs.dotnet-sdk
     pkgs.gimp
-    pkgs.google-antigravity-cli
     pkgs.hashlink
     pkgs.haxe
     pkgs.opencode

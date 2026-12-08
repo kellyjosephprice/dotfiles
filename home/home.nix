@@ -50,6 +50,7 @@
     pkgs.claude-code
     pkgs.gnomeExtensions.tailscale-status
     pkgs.gnumake
+    pkgs.google-antigravity-cli
     pkgs.inotify-tools
     pkgs.nodejs
     pkgs.tree
@@ -90,6 +91,7 @@
   #
   home.sessionVariables = {
     EDITOR = "nvim";
+    SHELL = "zsh";
   };
 
   # Let Home Manager install and manage itself.
